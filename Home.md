@@ -1,4 +1,3 @@
-
 # Co libraries
 
   Libraries that support Co via thunk or promise style return values:
@@ -15,3 +14,4 @@
   - [co-render](https://github.com/visionmedia/co-render) - template rendering built on consolidate.js
   - [co-views](https://github.com/visionmedia/co-views) - higher level template rendering based on co-render
   - [co-request](https://github.com/stonedmind/co-request) - request library wrapper
+  - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
