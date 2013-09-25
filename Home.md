@@ -15,3 +15,4 @@
   - [co-views](https://github.com/visionmedia/co-views) - higher level template rendering based on co-render
   - [co-request](https://github.com/stonedmind/co-request) - request library wrapper
   - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
+  - [thunker] (https://github.com/stonedmind/thunker) - thunker module wrapper. Returns thunked API
