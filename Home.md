@@ -16,3 +16,4 @@
   - [co-request](https://github.com/stonedmind/co-request) - request library wrapper
   - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
   - [thunker] (https://github.com/stonedmind/thunker) - thunker module wrapper. Returns thunked API
+  - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
