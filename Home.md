@@ -19,3 +19,4 @@
   - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
   - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
   - [co-assert-timeout](https://github.com/koajs/co-assert-timeout) - Assert a timeout on a thunk or generator function
+  - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
