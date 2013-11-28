@@ -21,6 +21,6 @@
   - [co-assert-timeout](https://github.com/koajs/co-assert-timeout) - Assert a timeout on a thunk or generator function
   - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
   - [body](https://github.com/Raynos/body) - Parse HTTP requests bodies with thunks
-  - [raw-body](https://github.com/stream-utils) - get and validate the raw body of a readable stream
+  - [raw-body](https://github.com/stream-utils/raw-body) - get and validate the raw body of a readable stream
   - [save-to](https://github.com/stream-utils/save-to) - save a stream to a file
   - [hash-stream](https://github.com/stream-utils/hash-stream) - yield the hash of a stream or file
