@@ -26,3 +26,4 @@
   - [raw-body](https://github.com/stream-utils/raw-body) - get and validate the raw body of a readable stream
   - [save-to](https://github.com/stream-utils/save-to) - save a stream to a file
   - [hash-stream](https://github.com/stream-utils/hash-stream) - yield the hash of a stream or file
+  - [archan](https://github.com/cojs/archan) - array-like channels
