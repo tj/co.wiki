@@ -7,6 +7,24 @@
   - [save-to](https://github.com/stream-utils/save-to) - save a stream to a file
   - [hash-stream](https://github.com/stream-utils/hash-stream) - yield the hash of a stream or file
 
+## HTTP Servers
+
+  Libraries specifically for use with HTTP servers.
+
+  - [body](https://github.com/Raynos/body) - Parse HTTP requests bodies with thunks
+  - [co-body](https://github.com/visionmedia/co-body) - parse request bodies
+  - [co-busboy](https://github.com/cojs/busboy) - parse multipart bodies
+  - [co-render](https://github.com/visionmedia/co-render) - template rendering built on consolidate.js
+  - [co-views](https://github.com/visionmedia/co-views) - higher level template rendering based on co-render
+
+## Flow Control
+
+  - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
+  - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
+  - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
+  - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
+  - [archan](https://github.com/cojs/archan) - array-like channels
+
 ## API Wrappers
 
   Libraries that more-or-less just wrap other libraries.
@@ -23,20 +41,3 @@
   - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
   - [co-express](https://github.com/mciparelli/co-express) - [express](https://github.com/visionmedia/express) wrapper that enables generators to be used as middle wares
   - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
-
-## HTTP Servers
-
-  Libraries specifically for use with HTTP servers.
-
-  - [body](https://github.com/Raynos/body) - Parse HTTP requests bodies with thunks
-  - [co-body](https://github.com/visionmedia/co-body) - parse request bodies
-  - [co-render](https://github.com/visionmedia/co-render) - template rendering built on consolidate.js
-  - [co-views](https://github.com/visionmedia/co-views) - higher level template rendering based on co-render
-
-## Flow Control
-
-  - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
-  - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
-  - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
-  - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
-  - [archan](https://github.com/cojs/archan) - array-like channels
