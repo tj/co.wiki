@@ -14,6 +14,7 @@
   - [body](https://github.com/Raynos/body) - Parse HTTP requests bodies with thunks
   - [co-body](https://github.com/visionmedia/co-body) - parse request bodies
   - [co-busboy](https://github.com/cojs/busboy) - parse multipart bodies
+  - [co-multipart](https://github.com/cojs/multipart) - parse multipart bodies and save to disk
   - [co-render](https://github.com/visionmedia/co-render) - template rendering built on consolidate.js
   - [co-views](https://github.com/visionmedia/co-views) - higher level template rendering based on co-render
 
