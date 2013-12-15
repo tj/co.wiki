@@ -6,6 +6,7 @@
   - [raw-body](https://github.com/stream-utils/raw-body) - get and validate the raw body of a readable stream
   - [save-to](https://github.com/stream-utils/save-to) - save a stream to a file
   - [hash-stream](https://github.com/stream-utils/hash-stream) - yield the hash of a stream or file
+  - [cogent](https://github.com/cojs/cogent) - simpler HTTP requests using co
 
 ## HTTP Servers
 
