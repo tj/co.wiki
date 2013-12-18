@@ -36,6 +36,7 @@
   - [level-co](https://github.com/juliangruber/level-co) - levelup wrapper
   - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
   - [co-wait](https://github.com/juliangruber/co-wait) - setTimeout wrapper
+  - [co-monk](https://github.com/visionmedia/co-monk) - monk mongodb wrapper
   - [co-request](https://github.com/postquagga/co-request) - request library wrapper
   - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
   - [thunker] (https://github.com/postquagga/thunker) - thunker module wrapper. Returns thunked API
