@@ -39,6 +39,7 @@
   - [co-monk](https://github.com/visionmedia/co-monk) - monk mongodb wrapper
   - [co-request](https://github.com/postquagga/co-request) - request library wrapper
   - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
+  - [co-ssh](https://github.com/visionmedia/co-ssh) - ssh client
   - [thunker] (https://github.com/postquagga/thunker) - thunker module wrapper. Returns thunked API
   - [thunkify] (https://github.com/visionmedia/node-thunkify) - turn a regular node function into one which returns a thunk
   - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
