@@ -26,6 +26,7 @@
   - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
   - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
   - [archan](https://github.com/cojs/archan) - array-like channels
+  - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
 
 ## API Wrappers
 
