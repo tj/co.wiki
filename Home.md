@@ -28,7 +28,7 @@
   - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
   - [archan](https://github.com/cojs/archan) - array-like channels
   - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
-  - [comm](https://github.com/logicalparadox/comm) - Rust-inspired communication primitives for asyncronous message passing.
+  - [comm](https://github.com/logicalparadox/comm) - Rust-inspired communication primitives for asynchronous message passing.
 
 ## API Wrappers
 
