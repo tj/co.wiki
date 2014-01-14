@@ -54,3 +54,4 @@
   - [co-express](https://github.com/mciparelli/co-express) - [express](https://github.com/visionmedia/express) wrapper that enables generators to be used as middle wares
   - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
   - [co-pg](https://github.com/basicdays/co-pg) - PostgreSQL wrapper
+  - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
