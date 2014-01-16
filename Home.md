@@ -40,7 +40,7 @@
 
   - [co-fs](https://github.com/visionmedia/co-fs) - core `fs` function wrappers
   - [co-exec](https://github.com/visionmedia/co-exec) - core `exec` function wrapper
-  - [level-co](https://github.com/juliangruber/level-co) - levelup wrapper
+  - [co-level](https://github.com/juliangruber/co-level) - levelup wrapper
   - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
   - [co-wait](https://github.com/juliangruber/co-wait) - setTimeout wrapper
   - [co-monk](https://github.com/visionmedia/co-monk) - monk mongodb wrapper
