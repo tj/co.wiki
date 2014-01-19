@@ -9,6 +9,7 @@
   - [check-sum](https://github.com/stream-utils/check-sum) - assert multiple checksums on a stream in parallel
   - [cogent](https://github.com/cojs/cogent) - simpler HTTP requests using co
   - [pswd](https://github.com/cojs/pswd) - hash and compare passwords with pbkdf2
+  - [unglob](https://github.com/cojs/unglob) - unglob a list of files/globs based on a directory or another list of files
 
 ## HTTP Servers
 
@@ -29,7 +30,6 @@
   - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
   - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
   - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
-  - [archan](https://github.com/cojs/archan) - array-like channels
   - [parchan](https://github.com/cojs/parchan) - order-preserving channels for parallel execution 
   - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
   - [comm](https://github.com/logicalparadox/comm) - Rust-inspired communication primitives for asynchronous message passing.
