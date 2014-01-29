@@ -55,3 +55,4 @@
   - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
   - [co-pg](https://github.com/basicdays/co-pg) - PostgreSQL wrapper
   - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
+  - [co-rethinkdb](https://github.com/rkusa/co-rethinkdb) - RethinkDB wrapper
