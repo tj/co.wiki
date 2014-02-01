@@ -25,6 +25,7 @@
 
 ## Flow Control
 
+  - [co-thread](https://github.com/visionmedia/co-thread) - execute N light-weight threads (generator functions) in parallel
   - [co-parallel](https://github.com/visionmedia/co-parallel) - parallel execution with concurrency support
   - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
   - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
