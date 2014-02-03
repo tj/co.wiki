@@ -46,11 +46,11 @@
   - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
   - [co-wait](https://github.com/juliangruber/co-wait) - setTimeout wrapper
   - [co-monk](https://github.com/visionmedia/co-monk) - monk mongodb wrapper
-  - [co-request](https://github.com/postquagga/co-request) - request library wrapper
+  - [co-request](https://github.com/leukhin/co-request) - request library wrapper
   - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
   - [co-ssh](https://github.com/visionmedia/co-ssh) - ssh client
   - [co-aws2](https://github.com/visionmedia/co-aws) - aws client
-  - [thunker] (https://github.com/postquagga/thunker) - thunker module wrapper. Returns thunked API
+  - [thunker] (https://github.com/leukhin/thunker) - thunker module wrapper. Returns thunked API
   - [thunkify] (https://github.com/visionmedia/node-thunkify) - turn a regular node function into one which returns a thunk
   - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
   - [co-express](https://github.com/mciparelli/co-express) - [express](https://github.com/visionmedia/express) wrapper that enables generators to be used as middle wares
