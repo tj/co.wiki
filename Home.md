@@ -35,6 +35,7 @@
   - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
   - [comm](https://github.com/logicalparadox/comm) - Rust-inspired communication primitives for asynchronous message passing.
   - [co-process](https://github.com/juliangruber/co-process) - Concurrent producer/consumer processing
+  - [co-queue](https://github.com/segmentio/co-queue) - A FIFO queue
 
 ## API Wrappers
 
