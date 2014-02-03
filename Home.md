@@ -34,6 +34,7 @@
   - [parchan](https://github.com/cojs/parchan) - order-preserving channels for parallel execution 
   - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
   - [comm](https://github.com/logicalparadox/comm) - Rust-inspired communication primitives for asynchronous message passing.
+  - [co-process](https://github.com/juliangruber/co-process) - Concurrent producer/consumer processing
 
 ## API Wrappers
 
