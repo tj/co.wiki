@@ -59,3 +59,7 @@
   - [co-pg](https://github.com/basicdays/co-pg) - PostgreSQL wrapper
   - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
   - [co-rethinkdb](https://github.com/rkusa/co-rethinkdb) - RethinkDB wrapper
+
+## Streams
+
+  - [co-sse](https://github.com/juliangruber/co-sse) - Server-Sent Events stream
