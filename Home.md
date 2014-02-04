@@ -10,6 +10,7 @@
   - [cogent](https://github.com/cojs/cogent) - simpler HTTP requests using co
   - [pswd](https://github.com/cojs/pswd) - hash and compare passwords with pbkdf2
   - [unglob](https://github.com/cojs/unglob) - unglob a list of files/globs based on a directory or another list of files
+  - [co-child-process](https://github.com/cojs/child-process) - spawn a child process with `stdin` support
 
 ## HTTP Servers
 
