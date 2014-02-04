@@ -62,4 +62,5 @@
 
 ## Streams
 
+  - [co-stream](https://github.com/juliangruber/co-stream) - The stream spec
   - [co-sse](https://github.com/juliangruber/co-sse) - Server-Sent Events stream
