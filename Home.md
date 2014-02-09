@@ -65,3 +65,4 @@
 
   - [co-stream](https://github.com/juliangruber/co-stream) - The stream spec
   - [co-sse](https://github.com/juliangruber/co-sse) - Server-Sent Events stream
+  - [co-map](https://github.com/juliangruber/co-map) - Map a stream over a function
