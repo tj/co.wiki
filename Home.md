@@ -68,3 +68,4 @@
   - [co-map](https://github.com/juliangruber/co-map) - Map a stream over a function
   - [co-from-stream](https://github.com/juliangruber/co-from-stream) - Convert a node stream
   - [co-cat](https://github.com/juliangruber/co-cat) - Concatenate streams
+  - [co-respond](https://github.com/juliangruber/co-respond) - Respond to HTTP requests
