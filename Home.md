@@ -28,11 +28,11 @@
 
   - [co-thread](https://github.com/visionmedia/co-thread) - execute N light-weight threads (generator functions) in parallel
   - [co-parallel](https://github.com/visionmedia/co-parallel) - parallel execution with concurrency support
+  - [chanel](https://github.com/cojs/chanel) - parallel execution with concurrency and "streaming" support
   - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
   - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
   - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
   - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
-  - [parchan](https://github.com/cojs/parchan) - order-preserving channels for parallel execution 
   - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
   - [comm](https://github.com/logicalparadox/comm) - Rust-inspired communication primitives for asynchronous message passing.
   - [co-process](https://github.com/juliangruber/co-process) - Concurrent producer/consumer processing
