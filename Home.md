@@ -67,6 +67,7 @@
   - [co-stream](https://github.com/juliangruber/co-stream) - The stream spec
   - [co-sse](https://github.com/juliangruber/co-sse) - Server-Sent Events stream
   - [co-map](https://github.com/juliangruber/co-map) - Map a stream over a function
+  - [co-stream-map](https://github.com/juliangruber/co-stream-map) - Map a stream over a stream
   - [co-from-stream](https://github.com/juliangruber/co-from-stream) - Convert a node stream
   - [co-cat](https://github.com/juliangruber/co-cat) - Concatenate streams
   - [co-respond](https://github.com/juliangruber/co-respond) - Respond to HTTP requests
