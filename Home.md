@@ -31,6 +31,7 @@
   - [chanel](https://github.com/cojs/chanel) - parallel execution with concurrency and "streaming" support
   - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
   - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
+  - [co-write](https://github.com/juliangruber/co-write) - write to streams, respecting backpressure
   - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
   - [chan](https://github.com/brentburgoyne/chan) - A go style channel implementation for JavaScript that works nicely with co.
   - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
