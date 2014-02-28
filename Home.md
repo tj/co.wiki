@@ -61,6 +61,7 @@
   - [co-pg](https://github.com/basicdays/co-pg) - PostgreSQL wrapper
   - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
   - [co-rethinkdb](https://github.com/rkusa/co-rethinkdb) - RethinkDB wrapper
+  - [co-mongo](https://github.com/thomseddon/co-mongo) - Complete mongodb wrapper
 
 ## Streams
 
