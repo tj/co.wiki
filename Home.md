@@ -28,6 +28,7 @@
 
   - [co-thread](https://github.com/visionmedia/co-thread) - execute N light-weight threads (generator functions) in parallel
   - [co-parallel](https://github.com/visionmedia/co-parallel) - parallel execution with concurrency support
+  - [co-gather](https://github.com/dead-horse/co-gather) - similar with co-parallel, but will gather all the results even error happened
   - [chanel](https://github.com/cojs/chanel) - parallel execution with concurrency and "streaming" support
   - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
   - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
