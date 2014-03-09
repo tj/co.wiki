@@ -45,6 +45,7 @@
   Libraries that more-or-less just wrap other libraries.
 
   - [co-fs](https://github.com/visionmedia/co-fs) - core `fs` function wrappers
+  - [co-fs-plus](https://github.com/fundon/co-fs-plus) - supports `fs.walk` for 'co-fs'
   - [co-exec](https://github.com/visionmedia/co-exec) - core `exec` function wrapper
   - [co-level](https://github.com/juliangruber/co-level) - levelup wrapper
   - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
