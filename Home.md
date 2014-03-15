@@ -11,6 +11,7 @@
   - [pswd](https://github.com/cojs/pswd) - hash and compare passwords with pbkdf2
   - [unglob](https://github.com/cojs/unglob) - unglob a list of files/globs based on a directory or another list of files
   - [co-child-process](https://github.com/cojs/child-process) - spawn a child process with `stdin` support
+  - [co-walk](https://github.com/queckezz/co-walk) - walk a file tree and return a list of files
 
 ## HTTP Servers
 
