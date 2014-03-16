@@ -65,6 +65,7 @@
   - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
   - [co-rethinkdb](https://github.com/rkusa/co-rethinkdb) - RethinkDB wrapper
   - [co-mongo](https://github.com/thomseddon/co-mongo) - Complete mongodb wrapper
+  - [co-nano](https://github.com/OlavHN/co-nano) - CouchDB nano wrapper
 
 ## Streams
 
