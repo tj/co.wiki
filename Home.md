@@ -41,6 +41,7 @@ Libraries specifically for use with HTTP servers.
 - [co-process](https://github.com/juliangruber/co-process) - Concurrent producer/consumer processing
 - [co-queue](https://github.com/segmentio/co-queue) - A FIFO queue
 - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
+- [co-retry](https://github.com/mvila/co-retry) - Automatically retry generators that fail
 - [co-select](https://github.com/eugeneware/co-select) – Yield the first async value returned for the co generator library
 - [co-sleep](https://github.com/eugeneware/co-sleep) – setTimeout that works with the co generator framework
 - [co-spawn](https://github.com/eugeneware/co-spawn) – setImmediate for the co generator framework
