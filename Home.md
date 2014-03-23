@@ -37,6 +37,7 @@ Libraries specifically for use with HTTP servers.
 - [co-flow](https://github.com/fluidsonic/co-flow) – Flexible execution flow addons (all, any, wait) for co
 - [co-gate](https://github.com/nashibao/co-gate) – Gate module to guard asynchronous API with a callback
 - [co-gather](https://github.com/dead-horse/co-gather) - similar with co-parallel, but will gather all the results even error happened
+- [co-limiter](https://github.com/mvila/co-limiter) - Limits how many generators can be ran at the same time
 - [co-parallel](https://github.com/visionmedia/co-parallel) - parallel execution with concurrency support
 - [co-priority-queue](https://github.com/mvila/co-priority-queue) - A simple priority queue
 - [co-process](https://github.com/juliangruber/co-process) - Concurrent producer/consumer processing
