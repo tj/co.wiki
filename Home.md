@@ -57,7 +57,8 @@ Libraries specifically for use with HTTP servers.
 - [coo](https://github.com/Pana/coo) – Flow control library based on co
 - [defer](https://github.com/cojs/defer) - `setImmediate`, `setTimeout`, etc. with generators
 - [parchan](https://github.com/cojs/parchan) – Order-preserving channels for parallel execution
-
+- [co-filter](https://github.com/matthewmueller/co-filter) - Parallel filter generator function
+- [co-reject](https://github.com/matthewmueller/co-reject) - Parallel reject generator function
 
 ## API Wrappers
 
