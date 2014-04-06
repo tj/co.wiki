@@ -80,6 +80,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-github](https://github.com/dead-horse/co-github) – co wrapper for node github api
 - [co-jugglingdb](https://github.com/sutro/co-jugglingdb) – Wrap jugglingdb methods for use with co
 - [co-level](https://github.com/juliangruber/co-level) - levelup wrapper
+- [co-limits](https://github.com/xat/co-limits) - co support for [limits.js](https://github.com/xat/limits.js)
 - [co-mail](https://github.com/coderhaoxin/co-mail) – nodemailer wrapper for co
 - [co-mongo](https://github.com/thomseddon/co-mongo) - Complete mongodb wrapper
 - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
