@@ -70,6 +70,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-baidu-push](https://github.com/coderhaoxin/co-baidu-push) – a wrapper of baidu-push for co or koa
 - [co-baidu-bcs](https://github.com/coderhaoxin/co-baidu-bcs) – a wrapper of baidu-bcs for koa or co
 - [co-common](https://github.com/Pana/co-common) – Simple wrapper to co and relate library, such as co-fs, co-wait, thunkify.. for easy use
+- [co-couchbase](https://github.com/yaru22/co-couchbase) - a [`couchbase`](https://github.com/couchbase/couchnode) wrapper
 - [co-event](https://github.com/segmentio/co-event) - return emitter events in sequence 
 - [co-easymongo](https://github.com/yamb/co-easymongo) – Co-based easymongo
 - [co-exec](https://github.com/visionmedia/co-exec) - core `exec` function wrapper
