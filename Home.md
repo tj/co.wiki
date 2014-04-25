@@ -120,6 +120,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-read](https://github.com/juliangruber/co-read) – Consume a readable stream generator-style
 - [co-respond](https://github.com/juliangruber/co-respond) - Respond to HTTP requests
 - [co-sse](https://github.com/juliangruber/co-sse) - Server-Sent Events stream
+- [co-sse-events](https://github.com/queckezz/co-sse-events) - Stream Server-Sent Events from an emitter
 - [co-stream](https://github.com/juliangruber/co-stream) - The stream spec
 - [co-stream-map](https://github.com/juliangruber/co-stream-map) - Map a stream over a stream
 - [screams](https://github.com/cojs/screams) – Simpler object streams using generators
