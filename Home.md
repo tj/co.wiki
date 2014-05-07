@@ -111,7 +111,7 @@ Libraries that more-or-less just wrap other libraries.
 - [remodel](https://github.com/thoughtindustries/remodel) – Generator-based query interface for rethinkdb
 - [repl-co](https://github.com/sidorares/repl-co) – node repl with yield support
 - [rethinkdb-co](https://github.com/hden/rethinkdb-co) – Harness RethinkDB Callbacks with ECMAScript 6 Generators
-
+- [genify](https://github.com/ivpusic/genify) – Bringing power of javascript generators into normal javascript environment
 
 ## Streams
 
