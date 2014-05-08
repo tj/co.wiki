@@ -65,6 +65,8 @@ Libraries specifically for use with HTTP servers.
 ## API Wrappers
 
 Libraries that more-or-less just wrap other libraries.
+
+- [mdz](https://github.com/normalize/mdz) - promisify most of node's async methods
 - [co-foreach](https://github.com/ivpusic/co-foreach) - Run generator function as forEach loop callback
 - [co-aliyun-oss](https://github.com/coderhaoxin/co-aliyun-oss) – aliyun oss client for co or koa
 - [co-aws2](https://github.com/visionmedia/co-aws) – AWS wrapper for generators
