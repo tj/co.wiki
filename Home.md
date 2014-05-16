@@ -62,6 +62,7 @@ Libraries specifically for use with HTTP servers.
 - [co-filter](https://github.com/matthewmueller/co-filter) - Parallel filter generator function
 - [co-reject](https://github.com/matthewmueller/co-reject) - Parallel reject generator function
 - [co-ware](https://github.com/fundon/co-ware) - Easily create your own middleware layer using generators
+- [composedly](https://github.com/fundon/composedly) - Create compositions of middleware and named it
 
 ## API Wrappers
 
