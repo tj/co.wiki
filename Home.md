@@ -110,6 +110,7 @@ Libraries that more-or-less just wrap other libraries.
 - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
 - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
 - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
+- [promisifier.js](https://github.com/Deathspike/promisifier.js) - Converts callback-based APIs to ES6 promises with convenient chainable promises.
 - [thu](https://github.com/arunoda/node-thu) – Simple utility to generate thunks on the fly
 - [thunker] (https://github.com/leukhin/thunker) - thunker module wrapper. Returns thunked API
 - [thunkify] (https://github.com/visionmedia/node-thunkify) - turn a regular node function into one which returns a thunk
