@@ -37,6 +37,7 @@ Libraries specifically for use with HTTP servers.
 - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
 - [co-first](https://github.com/eugeneware/co-first) – Yield the first async value returned for the co generator library
 - [co-flow](https://github.com/fluidsonic/co-flow) – Flexible execution flow addons (all, any, wait) for co
+- [co-control](https://github.com/mcwhittemore/co-control) - Kick off async processes but don't pause code execution until you need the result.
 - [co-gate](https://github.com/nashibao/co-gate) – Gate module to guard asynchronous API with a callback
 - [co-gather](https://github.com/dead-horse/co-gather) - similar with co-parallel, but will gather all the results even error happened
 - [co-limiter](https://github.com/mvila/co-limiter) - Limits how many generators can be ran at the same time
