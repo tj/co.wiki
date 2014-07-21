@@ -98,7 +98,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-monk](https://github.com/visionmedia/co-monk) - monk mongodb wrapper
 - [co-mysql](https://github.com/coderhaoxin/co-mysql) – a mysql wrapper for co or koa
 - [co-nano](https://github.com/OlavHN/co-nano) - CouchDB nano wrapper
-- [co-node-trello](https://www.npmjs.org/package/co-node-trello) - A wrapper for [node-trello](https://github.com/adunkman/node-trello)
+- [co-node-trello](https://github.com/netpoetica/co-node-trello) - A wrapper for [node-trello](https://github.com/adunkman/node-trello)
 - [co-pg](https://github.com/basicdays/co-pg) - PostgreSQL wrapper
 - [co-redis](https://github.com/mciparelli/co-redis) - node-redis wrapper
 - [co-repl](https://github.com/littlehaker/co-repl) – Write non-blocking code in a nice-ish way in a node.js repl
