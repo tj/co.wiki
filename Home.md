@@ -33,6 +33,7 @@ Libraries specifically for use with HTTP servers.
 ## Flow Control
 
 - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
+- [co-blackhole](https://github.com/nickpoorman/co-blackhole) - Filter and ignore errors.
 - [co-control](https://github.com/mcwhittemore/co-control) - Kick off async processes but don't pause code execution until you need the result.
 - [co-defer](https://github.com/cojs/defer) – setImmediate and stuff with generators
 - [co-each](https://github.com/juliangruber/co-each) - parallel foreach
