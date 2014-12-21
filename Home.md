@@ -3,6 +3,7 @@
 Libraries that support Co via thunk or promise style return values:
 
 - [co-child-process](https://github.com/cojs/child-process) - spawn a child process with `stdin` support
+- [prompt-promise](https://github.com/tunnckoCore/prompt-promise) - Sane CLI command prompt, confirm, multiline, password as promises
 - [co-prompt](https://github.com/visionmedia/co-prompt) - terminal user input utilities
 - [co-walk](https://github.com/queckezz/co-walk) - walk a file tree and return a list of files
 - [check-sum](https://github.com/stream-utils/check-sum) - assert multiple checksums on a stream in parallel
