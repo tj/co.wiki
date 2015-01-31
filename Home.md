@@ -29,7 +29,7 @@ Libraries specifically for use with HTTP servers.
 - [co-render](https://github.com/visionmedia/co-render) - template rendering built on consolidate.js
 - [co-views](https://github.com/visionmedia/co-views) - higher level template rendering based on co-render
 - [koa](https://github.com/koajs/koa) - Expressive middleware for node.js using generators
-
+- [co-next](https://github.com/moll/js-co-next) — Simple wrapper to use generators for request handlers and middleware. General purpose. Useful for Express routes.
 
 ## Flow Control
 
