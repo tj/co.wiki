@@ -128,3 +128,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-sse-events](https://github.com/queckezz/co-sse-events) - Stream Server-Sent Events from an emitter
 - [co-stream](https://github.com/juliangruber/co-stream) - The stream spec
 - [co-stream-map](https://github.com/juliangruber/co-stream-map) - Map a stream over a stream
+
+## Template
+
+- [co-ejs](https://github.com/nswbmw/co-ejs) - Embedded JavaScript Templates for ES6
