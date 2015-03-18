@@ -74,6 +74,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-foreach](https://github.com/ivpusic/co-foreach) - Run generator function as forEach loop callback
 - [co-aliyun-oss](https://github.com/coderhaoxin/co-aliyun-oss) – aliyun oss client for co or koa
 - [co-aws2](https://github.com/visionmedia/co-aws) – AWS wrapper for generators
+- [co-aws-sdk](https://github.com/booxood/co-aws-sdk) – AWS wrapper for generators
 - [co-baidu-push](https://github.com/coderhaoxin/co-baidu-push) – a wrapper of baidu-push for co or koa
 - [co-baidu-bcs](https://github.com/coderhaoxin/co-baidu-bcs) – a wrapper of baidu-bcs for koa or co
 - [co-common](https://github.com/Pana/co-common) – Simple wrapper to co and relate library, such as co-fs, co-wait, thunkify.. for easy use
