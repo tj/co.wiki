@@ -109,6 +109,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-wait](https://github.com/juliangruber/co-wait) - setTimeout wrapper
 - [co-wd](https://github.com/micnews/co-wd) - wd (webdriver) wrapper
 - [co-yongoose](https://github.com/littlehaker/co-yongoose) – A mongoose REPL with yield
+- [co-cache](https://github.com/nswbmw/co-cache) - wrap GeneratorFunction with cache.
 - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
 - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
 - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
@@ -132,4 +133,4 @@ Libraries that more-or-less just wrap other libraries.
 
 ## Template
 
-- [co-ejs](https://github.com/nswbmw/co-ejs) - Embedded JavaScript Templates for ES6
+- [co-ejs](https://github.com/nswbmw/co-ejs) - Embedded JavaScript Templates for koa
