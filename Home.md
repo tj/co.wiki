@@ -77,7 +77,6 @@ Libraries that more-or-less just wrap other libraries.
 - [co-aws-sdk](https://github.com/booxood/co-aws-sdk) – AWS wrapper for generators
 - [co-baidu-push](https://github.com/coderhaoxin/co-baidu-push) – a wrapper of baidu-push for co or koa
 - [co-baidu-bcs](https://github.com/coderhaoxin/co-baidu-bcs) – a wrapper of baidu-bcs for koa or co
-- [co-common](https://github.com/Pana/co-common) – Simple wrapper to co and relate library, such as co-fs, co-wait, thunkify.. for easy use
 - [co-couchbase](https://github.com/yaru22/co-couchbase) - a [`couchbase`](https://github.com/couchbase/couchnode) wrapper
 - [co-emitter](https://github.com/rschmukler/co-emitter) - emitter mixin/object that allows a middleware pattern using generators.
 - [co-event](https://github.com/segmentio/co-event) - return emitter events in sequence 
