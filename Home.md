@@ -104,6 +104,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-seven](https://github.com/cobaimelan/co-seven) – seven module in co harmony yield
 - [co-slug](https://github.com/marcusandre/co-slug) – create a slug with co and generators
 - [co-ssh](https://github.com/visionmedia/co-ssh) - ssh client
+- [co-temp](https://github.com/claudetech/co-temp) - co wraper for temp, to create temporary files and directories
 - [co-urllib](https://github.com/dead-horse/co-urllib) – co wraper for urllib
 - [co-wait](https://github.com/juliangruber/co-wait) - setTimeout wrapper
 - [co-wd](https://github.com/micnews/co-wd) - wd (webdriver) wrapper
