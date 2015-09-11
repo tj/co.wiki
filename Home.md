@@ -77,6 +77,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-aws-sdk](https://github.com/booxood/co-aws-sdk) – AWS wrapper for generators
 - [co-baidu-push](https://github.com/coderhaoxin/co-baidu-push) – a wrapper of baidu-push for co or koa
 - [co-baidu-bcs](https://github.com/coderhaoxin/co-baidu-bcs) – a wrapper of baidu-bcs for koa or co
+- [co-cache](https://github.com/nswbmw/co-cache) - Cache result in redis for GeneratorFunction or function that return a Promise.
 - [co-couchbase](https://github.com/yaru22/co-couchbase) - a [`couchbase`](https://github.com/couchbase/couchnode) wrapper
 - [co-emitter](https://github.com/rschmukler/co-emitter) - emitter mixin/object that allows a middleware pattern using generators.
 - [co-event](https://github.com/segmentio/co-event) - return emitter events in sequence 
@@ -109,7 +110,6 @@ Libraries that more-or-less just wrap other libraries.
 - [co-wait](https://github.com/juliangruber/co-wait) - setTimeout wrapper
 - [co-wd](https://github.com/micnews/co-wd) - wd (webdriver) wrapper
 - [co-yongoose](https://github.com/littlehaker/co-yongoose) – A mongoose REPL with yield
-- [co-cache](https://github.com/nswbmw/co-cache) - Cache result in redis for GeneratorFunction or function that return a Promise.
 - [gap](https://github.com/juliangruber/gap) - Generator friendly version of `tap`
 - [kongo](https://github.com/rschmukler/kongo) - Mongo-collection wrapper.
 - [mysql-co](https://github.com/sidorares/mysql-co) - mysql wrapper
