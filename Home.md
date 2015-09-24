@@ -52,6 +52,7 @@ Libraries specifically for use with HTTP servers.
 - [co-select](https://github.com/eugeneware/co-select) – Yield the first async value returned for the co generator library
 - [co-sleep](https://github.com/eugeneware/co-sleep) – setTimeout that works with the co generator framework
 - [co-spawn](https://github.com/eugeneware/co-spawn) – setImmediate for the co generator framework
+- [co-sqlite3](https://github.com/chenqing/co-sqlite3) - A promise version for node-sqlite3
 - [co-thread](https://github.com/visionmedia/co-thread) - execute N light-weight threads (generator functions) in parallel
 - [co-wait](https://github.com/juliangruber/co-wait) – setTimeout generator style
 - [co-write](https://github.com/juliangruber/co-write) - write to streams, respecting backpressure
