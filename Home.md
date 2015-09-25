@@ -135,3 +135,7 @@ Libraries that more-or-less just wrap other libraries.
 ## Template
 
 - [co-ejs](https://github.com/nswbmw/co-ejs) - Embedded JavaScript Templates for koa
+
+## Logging
+
+- [co-slowlog](https://github.com/nswbmw/co-slowlog) - slowlog for GeneratorFunction or function that return a Promise.
