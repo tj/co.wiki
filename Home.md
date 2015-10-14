@@ -91,6 +91,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-jugglingdb](https://github.com/sutro/co-jugglingdb) – Wrap jugglingdb methods for use with co
 - [co-level](https://github.com/juliangruber/co-level) - levelup wrapper
 - [co-limits](https://github.com/xat/co-limits) - co support for [limits.js](https://github.com/xat/limits.js)
+- [co-mkdirp](https://github.com/chenqing/co-mkdirp) - A promise version for mkdirp
 - [co-mongo](https://github.com/thomseddon/co-mongo) - Complete mongodb wrapper
 - [co-mongodb](https://github.com/ArnaudCourbiere/co-mongodb) - native mongodb driver wrapper
 - [co-mongomq](https://github.com/fluidsonic/co-mongomq) – co wrapper for mongomq package
@@ -105,6 +106,7 @@ Libraries that more-or-less just wrap other libraries.
 - [co-rethinkdb](https://github.com/rkusa/co-rethinkdb) - RethinkDB wrapper
 - [co-seven](https://github.com/cobaimelan/co-seven) – seven module in co harmony yield
 - [co-slug](https://github.com/marcusandre/co-slug) – create a slug with co and generators
+- [co-sqlite3](https://github.com/chenqing/co-sqlite3) - A promise version for node-sqlite3
 - [co-ssh](https://github.com/visionmedia/co-ssh) - ssh client
 - [co-temp](https://github.com/claudetech/co-temp) - co wraper for temp, to create temporary files and directories
 - [co-urllib](https://github.com/dead-horse/co-urllib) – co wraper for urllib
