@@ -65,6 +65,7 @@ Libraries specifically for use with HTTP servers.
 - [co-reject](https://github.com/matthewmueller/co-reject) - Parallel reject generator function
 - [co-ware](https://github.com/fundon/co-ware) - Easily create your own middleware layer using generators
 - [composedly](https://github.com/fundon/composedly) - Create compositions of middleware and named it
+- [congestion](https://github.com/farhadi/congestion) - Generator-based congestion control
 
 ## API Wrappers
 
