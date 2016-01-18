@@ -66,6 +66,7 @@ Libraries specifically for use with HTTP servers.
 - [co-ware](https://github.com/fundon/co-ware) - Easily create your own middleware layer using generators
 - [composedly](https://github.com/fundon/composedly) - Create compositions of middleware and named it
 - [congestion](https://github.com/farhadi/congestion) - Generator-based congestion control
+- [co-functional](https://github.com/N0ps32/co-functional) - Functional helpers (map, filter, reduce, compose, ...)
 
 ## API Wrappers
 
