@@ -143,3 +143,7 @@ Libraries that more-or-less just wrap other libraries.
 ## Logging
 
 - [co-slowlog](https://github.com/nswbmw/co-slowlog) - slowlog for GeneratorFunction or function that return a Promise.
+
+## Others
+
+- [cassandra-co](https://github.com/kunalgolani/cassandra-co) - ORM for Cassandra's nodejs client
