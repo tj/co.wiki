@@ -13,7 +13,6 @@ Libraries that support Co via thunk or promise style return values:
 - [octokit.js](https://github.com/philschatz/octokit.js) - a GitHub API client using promises
 - [pswd](https://github.com/cojs/pswd) - hash and compare passwords with pbkdf2
 - [raw-body](https://github.com/stream-utils/raw-body) - get and validate the raw body of a readable stream
-- [save-to](https://github.com/stream-utils/save-to) - save a stream to a file
 - [unglob](https://github.com/cojs/unglob) - unglob a list of files/globs based on a directory or another 
 list of files
 - [fly](https://github.com/flyjs/fly) - New generation build system and task automation tool for node using generators.
