@@ -31,7 +31,7 @@ Libraries specifically for use with HTTP servers.
 - [co-next](https://github.com/moll/js-co-next) — Simple wrapper to use generators for request handlers and middleware. General purpose. Useful for Express routes.
 
 ## Flow Control
-- [async-co](https://github.com/131/async-co) - [async](https://github.com/caolan/async) flows backed up on generators & co
+- [async-co](https://github.com/131/async-co) - [async](https://github.com/caolan/async) flows backed up by generators & co
 - [co-assert-timeout](https://github.com/cojs/assert-timeout) - Assert a timeout on a thunk or generator function
 - [co-blackhole](https://github.com/nickpoorman/co-blackhole) - Filter and ignore errors.
 - [co-control](https://github.com/mcwhittemore/co-control) - Kick off async processes but don't pause code execution until you need the result.
