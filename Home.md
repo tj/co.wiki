@@ -16,7 +16,7 @@ Libraries that support Co via thunk or promise style return values:
 - [unglob](https://github.com/cojs/unglob) - unglob a list of files/globs based on a directory or another 
 list of files
 - [fly](https://github.com/flyjs/fly) - New generation build system and task automation tool for node using generators.
-
+- [eventemitter-co](https://github.com/131/eventemitter-co) - EventEmitter where you can yield stuff (with co support)
 ## HTTP Servers
 
 Libraries specifically for use with HTTP servers.
