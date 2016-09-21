@@ -10,7 +10,7 @@ Libraries that support Co via thunk or promise style return values:
 - [cogent](https://github.com/cojs/cogent) - simpler HTTP requests using co
 - [hash-stream](https://github.com/stream-utils/hash-stream) - yield the hash of a stream or file
 - [moko](https://github.com/mokojs/moko) - generator powered models
-- [octokit.js](https://github.com/philschatz/octokit.js) - a GitHub API client using promises
+- [octokat.js](https://github.com/philschatz/octokat.js) - a GitHub API client using promises
 - [pswd](https://github.com/cojs/pswd) - hash and compare passwords with pbkdf2
 - [raw-body](https://github.com/stream-utils/raw-body) - get and validate the raw body of a readable stream
 - [unglob](https://github.com/cojs/unglob) - unglob a list of files/globs based on a directory or another 
