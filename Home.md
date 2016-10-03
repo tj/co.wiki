@@ -17,6 +17,8 @@ Libraries that support Co via thunk or promise style return values:
 list of files
 - [fly](https://github.com/flyjs/fly) - New generation build system and task automation tool for node using generators.
 - [eventemitter-co](https://github.com/131/eventemitter-co) - EventEmitter where you can yield stuff (with co support)
+- [co-lambda-runner](https://github.com/rotemtam/co-lambda-runner) - An interface between generators and AWS Lambda functions
+
 ## HTTP Servers
 
 Libraries specifically for use with HTTP servers.
@@ -48,6 +50,7 @@ Libraries specifically for use with HTTP servers.
 - [co-queue](https://github.com/segmentio/co-queue) - A FIFO queue
 - [co-read](https://github.com/juliangruber/co-read) - consume readable streams
 - [co-retry](https://github.com/mvila/co-retry) - Automatically retry generators that fail
+- [co-jitter-retry](https://github.com/rotemtam/co-jitter-retry) - Retry generators, with full-jitter
 - [co-select](https://github.com/eugeneware/co-select) – Yield the first async value returned for the co generator library
 - [co-sleep](https://github.com/eugeneware/co-sleep) – setTimeout that works with the co generator framework
 - [co-spawn](https://github.com/eugeneware/co-spawn) – setImmediate for the co generator framework
