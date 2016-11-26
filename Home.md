@@ -69,7 +69,7 @@ Libraries specifically for use with HTTP servers.
 - [composedly](https://github.com/fundon/composedly) - Create compositions of middleware and named it
 - [congestion](https://github.com/farhadi/congestion) - Generator-based congestion control
 - [co-functional](https://github.com/N0ps32/co-functional) - Functional helpers (map, filter, reduce, compose, ...)
-
+- [co-compose](https://github.com/poppinss/co-compose) - Koa and AdonisJs style middleware for your own apps.
 ## API Wrappers
 
 Libraries that more-or-less just wrap other libraries.
